@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Veterinaria - Formulario</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <nav>
+        <img src="./logo.png" alt="Logo">
+        <div class="nav_box"><a href="index.html" class="nav-btn">Home</a></div>
+        <div class="nav_box"><a href="nosotros.html" class="nav-btn">Sobre Nosotros</a></div>
+        <div class="nav_box"><a href="./galeria.html" class="nav-btn">Galería</a></div>
+        <div class="nav_box"><a href="./contacto.html" class="nav-btn">Contacto</a></div>
+    </nav>
+
+    <div class="container">
+        <h2>Formulario de Animales</h2>
+
+        <form id="animalForm" class="form">
+        
+            <label for="nombre">Nombre del animal:</label>
+            <input type="text" id="nombre" name="nombre" placeholder="Nombre" required>
+        
+            <label for="especie">Especie:</label>
+            <input type="text" id="especie" name="especie" placeholder="Especie" required>
+        
+            <label for="edad">Edad:</label>
+            <input type="number" id="edad" name="edad" placeholder="Edad" min="0" required>
+        
+            <label for="nombrePro">Nombre del propietario:</label>
+            <input type="text" id="propietario" name="propietario" placeholder="Nombre del propietario" required>
+        
+            <label for="telefono">Teléfono de contacto:</label>
+            <input type="tel" id="telefono" name="telefono" placeholder="Teléfono de contacto" required>
+        
+            <button type="submit">Enviar</button>
+        
+        </form>
+
+
+        <h3>Animales Registrados</h3>
+        <ul id="animalList"></ul>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
